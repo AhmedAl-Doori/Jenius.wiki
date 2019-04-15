@@ -10,4 +10,4 @@ Using tuple unpacking, the user can pull each axis as a separate element and dis
 accel, mag = mylsm.read()
 x, y, z = accel
 ```
-
+### GPIOZero
